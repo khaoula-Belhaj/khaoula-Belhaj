@@ -4,7 +4,7 @@
 
 Final-year engineering student in Communicating Systems and Computer Security, specializing in network engineering, telecommunications and network automation. Seeking a **4–6 month final-year internship (PFE) starting February 2027**, open to pre-hire opportunities.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Khaoula%20Belhaj-0A66C2?logo=linkedin)](https://linkedin.com/in/khaoula-belhaj-1999163a6) [![Email](https://img.shields.io/badge/Email-khaoulabelhaj6%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:khaoulabelhaj6@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-khaoula--belhaj.github.io-6B4A2E?logo=googlechrome&logoColor=white)](https://khaoula-belhaj.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Khaoula%20Belhaj-0A66C2?logo=linkedin)](https://linkedin.com/in/khaoula-belhaj-1999163a6) [![Email](https://img.shields.io/badge/Email-khaoulabelhaj6%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:khaoulabelhaj6@gmail.com)
 
 ---
 
